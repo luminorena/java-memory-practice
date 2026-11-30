@@ -1,0 +1,13 @@
+package training.j4;
+
+import java.util.*;
+import java.time.*;
+import java.util.function.*;
+import java.util.concurrent.*;
+import java.util.concurrent.atomic.*;
+
+public class Solution {
+    public static List<String> createTwoChildren() {
+        throw new UnsupportedOperationException("TODO: самостоятельное решение");
+    }
+}
