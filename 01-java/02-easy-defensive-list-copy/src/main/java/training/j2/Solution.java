@@ -8,14 +8,13 @@ import java.util.concurrent.atomic.*;
 
 public class Solution {
 
-    List<String> list;
+    private final List<String> list;
 
     public Solution(List<String> names) {
         list = new ArrayList<>(names);
     }
 
     public List<String> names() {
-        return Collections.unmodifiableList(list);
+        return new ArrayList<>(list);
     }
-
 }

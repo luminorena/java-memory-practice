@@ -9,19 +9,28 @@ import java.util.concurrent.atomic.*;
 public class Solution {
 
     public static final class Key {
+        private final String country;
+        private final String number;
+
         public Key(String country, String number) {
-            throw new UnsupportedOperationException("TODO: самостоятельное решение");
+            this.country = country;
+            this.number = number;
         }
 
         @Override
         public boolean equals(Object other) {
-            throw new UnsupportedOperationException("TODO: самостоятельное решение");
+            if (!(other instanceof Key)) {
+                return false;
+            }
+
+            Key param = (Key) other;
+            return country.equals(param.country) && number.equals(param.number);
+
         }
 
         @Override
         public int hashCode() {
-            throw new UnsupportedOperationException("TODO: самостоятельное решение");
+            return Objects.hash(country) * 31 + Objects.hash(number);
         }
     }
-
 }
