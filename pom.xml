@@ -28,6 +28,15 @@
     <module>02-memory/02-easy-resource-cleanup</module>
   </modules>
 
+  <profiles>
+    <profile>
+      <id>patterns</id>
+      <modules>
+        <module>spring-patterns/01-chain-of-responsibility</module>
+      </modules>
+    </profile>
+  </profiles>
+
   <dependencies>
     <dependency>
       <groupId>org.junit.jupiter</groupId>
